@@ -95,9 +95,12 @@ trackpad_disable_while_typing = 1
 trackpad_scroll_factor        = 1.0
 gesture_live                  = 1   # gestures move with the fingers (keybindings.toml)
 
-# ── Overview (Super+Tab, 3 fingers) ─────────────────────────
-overview_gap_inner = 5
-overview_gap_outer = 30
+# ── Workspace overview (Super+D, 3 fingers) ─────────────────
+# Cards have square frames (no option for round ones); waybar stays below
+# the overview only with "layer": "bottom" (waybar config)
+workspace_overview_gap = 15   # between cards
+
+# ── Old overview (toggleoverview, only the hot corner opens it) ──
 enable_hotarea     = 0   # 1 = pointer in a screen corner opens the overview
 hotarea_corner     = 2   # 0 top left, 1 top right, 2 bottom left, 3 bottom right
 hotarea_size       = 10

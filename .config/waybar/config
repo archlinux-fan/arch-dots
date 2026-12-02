@@ -1,5 +1,6 @@
 {
-	"layer": "top",
+	// bottom: the workspace overview (Super+D) covers it; "top" stays above the overview
+	"layer": "bottom",
 	"position": "top",
 	"reload_style_on_change": true,
 
