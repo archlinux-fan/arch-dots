@@ -6,8 +6,9 @@
 [global]
 
 # ── Tags (mango's workspaces) ───────────────────────────────
-# Every monitor has its own tags 1-10 (Super+1..9, Super+0 = 10).
-tag_num              = 10
+# Every monitor has its own tags 1-9 (Super+1..8, Super+0 = 9; Super+9 is free),
+# so the overview (Super+D) is a 3x3 grid.
+tag_num              = 9
 view_current_to_back = 0   # 1 = Super+N on the shown tag goes back to the previous one
 tag_gather           = 0   # 1 = busy tags are renumbered 1, 2, 3 ... without gaps
 tag_carousel         = 0   # 1 = next / previous tag wraps around
